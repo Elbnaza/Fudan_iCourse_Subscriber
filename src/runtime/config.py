@@ -57,13 +57,13 @@ MODEL_PROVIDERS: list[dict] = [
     #     ],
     # },
     {
-        "name": "gemini",
-        "api_key_env": "GEMINI_API_KEY",
-        "base_url_env": "GEMINI_BASE_URL",
-        "default_base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+        "name": "openai",
+        "api_key_env": "OAI_API_KEY",
+        "base_url_env": "https://api.xingchiapi.com/v1",
+        "default_base_url": "https://api.xingchiapi.com/v1",
         "models": [
-            "gemini-2.5-flash",
-            "gemini-3-flash-preview",
+            "gpt-6.1-sol",
+          
         ],
     }
 ]
